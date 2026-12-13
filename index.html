@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STRIVERS ACADEMY LEARNING MANAGEMENT SYSTEM</title>
+<meta name="description" content="Strivers Academy Learning Management System: school website, LMS, online store, digital library, projects portfolio and central image library. Learn. Create. Innovate. Succeed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+
+<!-- Loading animation -->
+<div id="splash" aria-hidden="true"><div class="splash-mark"><img data-img="school-logo" alt=""><span class="spinner"></span></div><p>STRIVERS ACADEMY</p></div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="bar container">
+    <a class="brand" href="#home" aria-label="Strivers Academy home">
+      <img class="logo" data-img="school-logo" alt="Strivers Academy logo" width="46" height="46">
+      <span class="brand-text"><b data-content="school.name">STRIVERS ACADEMY</b><small data-i18n="brand.sub">Learning Management System</small></span>
+    </a>
+    <div class="actions">
+      <button class="icon-btn" data-act="openSearch" aria-label="Search" title="Search"><span data-ico="search"></span></button>
+      <label class="sr-only" for="langSel">Language</label>
+      <select id="langSel" class="lang-sel" aria-label="Language"><option value="en">English</option><option value="am">አማርኛ</option></select>
+      <button class="icon-btn" data-act="toggleTheme" id="themeBtn" aria-label="Toggle dark and light mode" title="Dark / light mode"><span data-ico="moon"></span></button>
+      <div class="pop-wrap">
+        <button class="icon-btn" data-act="toggleNotif" aria-label="Notifications" title="Notifications" aria-haspopup="true"><span data-ico="bell"></span><span class="badge-dot" id="notifCount" hidden>0</span></button>
+        <div class="popover" id="notifPanel" hidden role="region" aria-label="Notifications"></div>
+      </div>
+      <button class="icon-btn" data-act="openCart" aria-label="Shopping cart" title="Shopping cart"><span data-ico="cart"></span><span class="badge-dot" id="cartCount">0</span></button>
+      <div class="pop-wrap" id="userArea"></div>
+      <button class="icon-btn nav-toggle" id="navToggle" data-act="toggleNav" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav"><span data-ico="menu"></span></button>
+    </div>
+  </div>
+  <nav class="nav" id="mainNav" aria-label="Main navigation">
+    <ul class="container">
+      <li><a class="nav-link" data-route="home" href="#home" data-i18n="nav.home">Home</a></li>
+      <li><a class="nav-link" data-route="about" href="#about" data-i18n="nav.about">About Us</a></li>
+      <li><a class="nav-link" data-route="learning" href="#learning" data-i18n="nav.learning">Learning Center</a></li>
+      <li><a class="nav-link" data-route="courses" href="#courses" data-i18n="nav.courses">Courses</a></li>
+      <li><a class="nav-link" data-route="library" href="#library" data-i18n="nav.library">Digital Library</a></li>
+      <li><a class="nav-link" data-route="store" href="#store" data-i18n="nav.store">Online Store</a></li>
+      <li><a class="nav-link" data-route="projects" href="#projects" data-i18n="nav.projects">My Projects</a></li>
+      <li><a class="nav-link" data-route="gallery" href="#gallery" data-i18n="nav.gallery">Image Gallery</a></li>
+      <li><a class="nav-link" data-route="teachers" href="#teachers" data-i18n="nav.teachers">Teachers</a></li>
+      <li><a class="nav-link" data-route="portal" href="#portal" data-i18n="nav.portal">Student Portal</a></li>
+      <li><a class="nav-link" data-route="contact" href="#contact" data-i18n="nav.contact">Contact Us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- ============ HOME ============ -->
+<section class="page" id="page-home" data-route="home">
+  <div class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow gold">Strivers Academy</p>
+        <h1><span data-content="school.name">STRIVERS ACADEMY</span><em data-i18n="hero.lms">Learning Management System</em></h1>
+        <p class="tagline" data-i18n="tagline">Learn. Create. Innovate. Succeed.</p>
+        <p class="lead" data-content="hero.desc">One platform for learning, creating and trading: courses and exams, a digital library, an online store for original products, a creative portfolio, and a central image library.</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href="#courses" data-i18n="hero.explore">Explore Learning</a>
+          <a class="btn btn-outline-light" href="#store" data-i18n="hero.store">Visit Online Store</a>
+        </div>
+        <ul class="hero-points">
+          <li><span data-ico="check"></span> Courses, quizzes &amp; certificates</li>
+          <li><span data-ico="check"></span> Store priced in ETB</li>
+          <li><span data-ico="check"></span> English &amp; Amharic</li>
+        </ul>
+      </div>
+      <div class="hero-art" aria-hidden="false">
+        <img class="h1" data-img="hero-campus" alt="" loading="eager">
+        <img class="h2" data-img="hero-classroom" alt="" loading="eager">
+        <img class="h3" data-img="hero-innovation" alt="" loading="eager">
+      </div>
+    </div>
+  </div>
+
+  <div class="strip" id="homeStrip"></div>
+
+  <section class="section container">
+    <div class="split">
+      <div>
+        <p class="eyebrow">About our school</p>
+        <h2 data-i18n="home.about.h">A school that learns, builds and shares</h2>
+        <p data-content="about.overview">Strivers Academy brings teaching, practice and creativity together. This text is an editable placeholder: replace it with the school's official introduction from Admin → Website content.</p>
+        <a class="btn btn-primary" href="#about" data-i18n="btn.readmore">Read more about us</a>
+      </div>
+      <div class="pillars">
+        <div class="pillar"><span data-ico="cap"></span><b>Learn</b><small>Courses, lessons, exams</small></div>
+        <div class="pillar"><span data-ico="pen"></span><b>Create</b><small>Projects &amp; designs</small></div>
+        <div class="pillar"><span data-ico="zap"></span><b>Innovate</b><small>Technology &amp; ideas</small></div>
+        <div class="pillar"><span data-ico="award"></span><b>Succeed</b><small>Results &amp; certificates</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="container">
+      <div class="section-head"><div><p class="eyebrow">Learning Center</p><h2 data-i18n="home.courses">Featured courses</h2></div><a class="link-more" href="#courses">All courses →</a></div>
+      <div class="grid g4" id="homeCourses"></div>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head"><div><p class="eyebrow">Online Store</p><h2 data-i18n="home.products">Featured products</h2></div><a class="link-more" href="#store">Open the store →</a></div>
+    <div class="grid g4" id="homeProducts"></div>
+  </section>
+
+  <section class="section band">
+    <div class="container">
+      <div class="section-head"><div><p class="eyebrow">My Projects</p><h2 data-i18n="home.innov">Latest innovations</h2></div><a class="link-more" href="#projects">All projects →</a></div>
+      <div class="grid g3" id="homeProjects"></div>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head"><div><p class="eyebrow">By the numbers</p><h2 data-i18n="home.stats">Academic statistics</h2></div><span class="badge demo">Live from demo data</span></div>
+    <div class="grid g4" id="homeStats"></div>
+  </section>
+
+  <section class="section band">
+    <div class="container">
+      <div class="section-head"><div><p class="eyebrow">Achievements</p><h2 data-i18n="home.ach">School achievements</h2></div><span class="badge demo">Editable placeholders</span></div>
+      <div class="grid g4">
+        <article class="card ach"><span data-ico="award"></span><h3 data-content="ach.1.t">Achievement title 1</h3><p data-content="ach.1.d">Add an official achievement here from Admin → Website content.</p></article>
+        <article class="card ach"><span data-ico="award"></span><h3 data-content="ach.2.t">Achievement title 2</h3><p data-content="ach.2.d">Add an official achievement here from Admin → Website content.</p></article>
+        <article class="card ach"><span data-ico="award"></span><h3 data-content="ach.3.t">Achievement title 3</h3><p data-content="ach.3.d">Add an official achievement here from Admin → Website content.</p></article>
+        <article class="card ach"><span data-ico="award"></span><h3 data-content="ach.4.t">Achievement title 4</h3><p data-content="ach.4.d">Add an official achievement here from Admin → Website content.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head"><div><p class="eyebrow">Student stories</p><h2 data-i18n="home.stories">Student success stories</h2></div><span class="badge demo">Sample text</span></div>
+    <div class="grid g3">
+      <article class="card story"><img data-img="stu-1" alt="" loading="lazy"><div><h3 data-content="story.1.t">Student story title</h3><p data-content="story.1.d">Replace with a real success story and photograph from the Image Library.</p></div></article>
+      <article class="card story"><img data-img="stu-2" alt="" loading="lazy"><div><h3 data-content="story.2.t">Student story title</h3><p data-content="story.2.d">Replace with a real success story and photograph from the Image Library.</p></div></article>
+      <article class="card story"><img data-img="stu-3" alt="" loading="lazy"><div><h3 data-content="story.3.t">Student story title</h3><p data-content="story.3.d">Replace with a real success story and photograph from the Image Library.</p></div></article>
+    </div>
+  </section>
+
+  <section class="section band">
+    <div class="container">
+      <div class="section-head"><div><p class="eyebrow">News</p><h2 data-i18n="home.news">Latest announcements</h2></div><a class="link-more" href="#news">News center →</a></div>
+      <div class="grid g3" id="homeNews"></div>
+    </div>
+  </section>
+
+  <section class="section container">
+    <div class="section-head"><div><p class="eyebrow">Testimonials</p><h2 data-i18n="home.testi">What people say</h2></div><span class="badge demo">Sample layout. Add real feedback</span></div>
+    <div class="grid g3">
+      <blockquote class="card quote"><p data-content="testi.1.q">“Replace this with a real comment from a parent, student or teacher.”</p><footer data-content="testi.1.a">Name, role</footer></blockquote>
+      <blockquote class="card quote"><p data-content="testi.2.q">“Replace this with a real comment from a parent, student or teacher.”</p><footer data-content="testi.2.a">Name, role</footer></blockquote>
+      <blockquote class="card quote"><p data-content="testi.3.q">“Replace this with a real comment from a parent, student or teacher.”</p><footer data-content="testi.3.a">Name, role</footer></blockquote>
+    </div>
+  </section>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="page" id="page-about" data-route="about" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">About us</p><h1 data-i18n="about.h">About Strivers Academy</h1><p class="lead" data-content="about.overview2">Official school facts have not been supplied, so every statement on this page is an editable placeholder. Update it from Admin → Website content.</p></div></header>
+  <div class="container section">
+    <div class="grid g3">
+      <article class="card feature"><span data-ico="eye"></span><h3 data-i18n="about.vision">Vision</h3><p data-content="about.vision">To be a school where every learner discovers talent, builds knowledge and creates value for the community.</p></article>
+      <article class="card feature"><span data-ico="target"></span><h3 data-i18n="about.mission">Mission</h3><p data-content="about.mission">To provide quality teaching, modern technology and a creative environment that prepare learners for further study and work.</p></article>
+      <article class="card feature"><span data-ico="heart"></span><h3 data-i18n="about.values">Core values</h3><p data-content="about.values">Integrity · Curiosity · Respect · Creativity · Perseverance · Service.</p></article>
+    </div>
+
+    <h2 class="h-gap" data-i18n="about.obj">Educational objectives</h2>
+    <ul class="check-list">
+      <li data-content="obj.1">Build strong foundations in core subjects.</li>
+      <li data-content="obj.2">Develop digital skills and responsible technology use.</li>
+      <li data-content="obj.3">Encourage creativity, research and problem solving.</li>
+      <li data-content="obj.4">Prepare learners for national examinations and the future.</li>
+    </ul>
+
+    <h2 class="h-gap" data-i18n="about.programs">Academic programs</h2>
+    <div class="grid g4">
+      <article class="card feature"><span data-ico="book"></span><h3>Core subjects</h3><p>Mathematics, languages, sciences and social studies (edit to match the school's real programs).</p></article>
+      <article class="card feature"><span data-ico="code"></span><h3>Technology</h3><p>ICT, programming and digital literacy.</p></article>
+      <article class="card feature"><span data-ico="pen"></span><h3>Creative arts</h3><p>Design, drawing, photography and media.</p></article>
+      <article class="card feature"><span data-ico="chart"></span><h3>Enterprise</h3><p>Entrepreneurship and practical projects.</p></article>
+    </div>
+
+    <h2 class="h-gap" data-i18n="about.facilities">School facilities</h2>
+    <div class="grid g3">
+      <figure class="card fig"><img data-img="edu-classroom" alt="" loading="lazy"><figcaption><b>Classrooms</b><span>Placeholder illustration. Replace with a real photograph.</span></figcaption></figure>
+      <figure class="card fig"><img data-img="edu-library" alt="" loading="lazy"><figcaption><b>Library</b><span>Placeholder illustration. Replace with a real photograph.</span></figcaption></figure>
+      <figure class="card fig"><img data-img="edu-lab" alt="" loading="lazy"><figcaption><b>Laboratory &amp; computer room</b><span>Placeholder illustration. Replace with a real photograph.</span></figcaption></figure>
+    </div>
+
+    <h2 class="h-gap" data-i18n="about.tech">Technology &amp; innovation</h2>
+    <div class="split">
+      <p data-content="about.tech">This platform itself is an example of innovation at the school: an LMS, a digital library, an online store and a portfolio built with HTML, CSS and JavaScript, ready to be connected to a database and secure backend.</p>
+      <img class="rounded" data-img="tech-circuit" alt="" loading="lazy">
+    </div>
+
+    <h2 class="h-gap" data-i18n="about.admin">School administration</h2>
+    <div class="grid g4">
+      <article class="card person"><img data-img="tea-1" alt="" loading="lazy"><b>School Director</b><small>Name to be added</small></article>
+      <article class="card person"><img data-img="tea-2" alt="" loading="lazy"><b>Vice Director</b><small>Name to be added</small></article>
+      <article class="card person"><img data-img="tea-3" alt="" loading="lazy"><b>Academic Head</b><small>Name to be added</small></article>
+      <article class="card person"><img data-img="tea-1" alt="" loading="lazy"><b>ICT Coordinator</b><small>Name to be added</small></article>
+    </div>
+
+    <h2 class="h-gap" data-i18n="about.activities">School activities</h2>
+    <ul class="check-list">
+      <li>Clubs and competitions (add real activities)</li><li>Exhibitions of student projects</li><li>Sports and cultural days</li><li>Parent and community meetings</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ LEARNING CENTER ============ -->
+<section class="page" id="page-learning" data-route="learning" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">Learning Center</p><h1 data-i18n="learning.h">One place for every learner, teacher and leader</h1><p class="lead">Sign in with a demo role to explore each dashboard. Demo mode keeps data in this browser only.</p></div></header>
+  <div class="container section">
+    <div class="grid g4" id="roleCards"></div>
+    <h2 class="h-gap">What the LMS includes</h2>
+    <div class="grid g3" id="lmsFeatures"></div>
+    <h2 class="h-gap" id="downloadCenterH">Download Center</h2>
+    <p class="muted">Documents you can download now, generated in your browser.</p>
+    <div class="grid g3" id="downloadCenter"></div>
+  </div>
+</section>
+
+<!-- ============ COURSES ============ -->
+<section class="page" id="page-courses" data-route="courses" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">Courses</p><h1 data-i18n="courses.h">Courses</h1><p class="lead">Video lessons, PDF lessons, quizzes, examinations and certificates.</p></div></header>
+  <div class="container section">
+    <div class="toolbar">
+      <div class="field-inline"><span data-ico="search"></span><input id="courseSearch" type="search" placeholder="Search courses" aria-label="Search courses"></div>
+      <div class="chips" id="courseChips" role="group" aria-label="Course categories"></div>
+      <button class="btn btn-primary btn-sm admin-only" data-act="entityAdd" data-ent="courses" hidden>+ Add course</button>
+    </div>
+    <div class="grid g3" id="courseGrid"></div>
+  </div>
+</section>
+
+<!-- ============ DIGITAL LIBRARY ============ -->
+<section class="page" id="page-library" data-route="library" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">Digital Library</p><h1 data-i18n="library.h">Digital Library</h1><p class="lead">Textbooks, notes, PDFs, research, past papers and videos. Search, preview and download.</p></div></header>
+  <div class="container section">
+    <div class="toolbar">
+      <div class="field-inline"><span data-ico="search"></span><input id="libSearch" type="search" placeholder="Search the library" aria-label="Search the library"></div>
+    </div>
+    <div class="chips" id="libChips" role="group" aria-label="Library categories"></div>
+    <div class="grid g4" id="libGrid"></div>
+  </div>
+</section>
+
+<!-- ============ STORE ============ -->
+<section class="page" id="page-store" data-route="store" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">Online Store</p><h1 data-i18n="store.h">Online Store</h1><p class="lead">Original educational and creative products, priced in Ethiopian Birr (ETB).</p>
+    <div class="pay-row"><span class="badge light">Telebirr</span><span class="badge light">CBE Birr</span><span class="badge light">Bank transfer</span><span class="badge light">Payment gateway: not connected (demo)</span></div></div></header>
+  <div class="container section">
+    <div class="toolbar">
+      <div class="field-inline"><span data-ico="search"></span><input id="storeSearch" type="search" placeholder="Search products" aria-label="Search products"></div>
+      <select id="storeSort" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name A–Z</option></select>
+      <label class="check-inline"><input type="checkbox" id="storeStock"> In stock only</label>
+      <label class="check-inline"><input type="checkbox" id="storeDeals"> Discounted</label>
+      <button class="btn btn-primary btn-sm admin-only" data-act="entityAdd" data-ent="products" hidden>+ Add product</button>
+      <button class="btn btn-ghost btn-sm" data-act="goAccount" data-tab="orders">My orders</button>
+    </div>
+    <div class="chips" id="storeChips" role="group" aria-label="Product categories"></div>
+    <p class="muted" id="storeCount" aria-live="polite"></p>
+    <div class="grid g4" id="productGrid"></div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="page" id="page-projects" data-route="projects" hidden>
+  <header class="page-hero projects-hero"><div class="container"><p class="eyebrow gold">Portfolio</p><h1>MY INNOVATIONS &amp; CREATIVE PROJECTS</h1><p class="statement">TURNING IDEAS INTO INNOVATION.</p><p class="lead">Websites, programming, design, illustration, photography, research and more.</p></div></header>
+  <div class="container section">
+    <div class="toolbar"><div class="chips" id="projChips" role="group" aria-label="Project categories"></div>
+      <button class="btn btn-primary btn-sm admin-only" data-act="entityAdd" data-ent="projects" hidden>+ Add project</button></div>
+    <div class="grid g3" id="projGrid"></div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="page" id="page-gallery" data-route="gallery" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">Image &amp; Media</p><h1>STRIVERS ACADEMY IMAGE &amp; MEDIA LIBRARY</h1><p class="lead">Every image used on this website lives here. Copy, download, select and export them all as one organised ZIP.</p>
+    <div class="hero-cta"><button class="btn btn-gold" data-act="zipAll" id="zipAllBtn"><span data-ico="download"></span> DOWNLOAD ALL IMAGES AS ZIP</button><span class="muted-light" id="galleryTotals"></span></div></div></header>
+  <div class="container section">
+    <div class="toolbar">
+      <div class="field-inline"><span data-ico="search"></span><input id="gallerySearch" type="search" placeholder="Search images by name or description" aria-label="Search images"></div>
+      <select id="gallerySort" aria-label="Sort images"><option value="name">Sort: Name</option><option value="newest">Newest</option><option value="size">File size</option></select>
+    </div>
+    <div class="chips" id="galleryChips" role="group" aria-label="Image categories"></div>
+    <div class="bulkbar" id="bulkBar">
+      <label class="check-inline"><input type="checkbox" id="selAllBox" aria-label="Select all visible images"> <span id="selCount">0 selected</span></label>
+      <button class="btn btn-ghost btn-sm" data-act="selectAll">Select All Images</button>
+      <button class="btn btn-ghost btn-sm" data-act="deselectAll">Deselect All</button>
+      <button class="btn btn-ghost btn-sm" data-act="copySelectedLinks"><span data-ico="link"></span> Copy Selected Image Links</button>
+      <button class="btn btn-primary btn-sm" data-act="downloadSelected"><span data-ico="download"></span> Download Selected Images</button>
+      <button class="btn btn-gold btn-sm" data-act="zipAll"><span data-ico="download"></span> Download All as ZIP</button>
+    </div>
+    <div class="progress-line" id="zipProgress" hidden><div></div><span></span></div>
+    <div class="admin-panel admin-only" id="galleryAdmin" hidden></div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- ============ TEACHERS ============ -->
+<section class="page" id="page-teachers" data-route="teachers" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">Teachers</p><h1 data-i18n="teachers.h">Our Teachers</h1><p class="lead">Sample teacher profiles. Manage them from Admin → Teachers.</p></div></header>
+  <div class="container section"><div class="grid g4" id="teacherGrid"></div></div>
+</section>
+
+<!-- ============ PORTAL ============ -->
+<section class="page" id="page-portal" data-route="portal" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">Student &amp; Teacher Portal</p><h1 data-i18n="portal.h">Student Portal</h1></div></header>
+  <div class="container section" id="portalRoot"></div>
+</section>
+
+<!-- ============ DIRECTOR ============ -->
+<section class="page" id="page-director" data-route="director" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">Director's overview</p><h1>Director's Dashboard</h1><p class="lead">What the platform delivers for the school, on one page.</p></div></header>
+  <div class="container section" id="directorRoot"></div>
+</section>
+
+<!-- ============ ADMIN ============ -->
+<section class="page" id="page-admin" data-route="admin" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">Administration</p><h1>Administration Dashboard</h1></div></header>
+  <div class="container section" id="adminRoot"></div>
+</section>
+
+<!-- ============ NEWS ============ -->
+<section class="page" id="page-news" data-route="news" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">News center</p><h1 data-i18n="news.h">Announcements &amp; News</h1></div></header>
+  <div class="container section">
+    <div class="toolbar"><div class="chips" id="newsChips" role="group" aria-label="News categories"></div>
+      <button class="btn btn-primary btn-sm admin-only" data-act="entityAdd" data-ent="news" hidden>+ Publish announcement</button></div>
+    <div class="news-list" id="newsList"></div>
+  </div>
+</section>
+
+<!-- ============ ACCOUNT ============ -->
+<section class="page" id="page-account" data-route="account" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">My account</p><h1>My Account</h1></div></header>
+  <div class="container section" id="accountRoot"></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="page" id="page-contact" data-route="contact" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">Contact</p><h1 data-i18n="contact.h">Contact Us</h1><p class="lead">Questions, orders, feedback or support. We read every message.</p></div></header>
+  <div class="container section">
+    <div class="grid g2 contact-grid">
+      <form class="card form" data-form="contact" novalidate>
+        <h2>Send a message</h2>
+        <label for="cName">Full name</label><input id="cName" name="name" autocomplete="name" required>
+        <label for="cEmail">Email</label><input id="cEmail" name="email" type="email" autocomplete="email" required>
+        <label for="cSubject">Subject</label><select id="cSubject" name="subject"><option>General question</option><option>Admissions</option><option>Store order</option><option>Technical support</option><option>Partnership</option></select>
+        <label for="cMsg">Message</label><textarea id="cMsg" name="message" rows="5" required></textarea>
+        <p class="err" role="alert" hidden></p>
+        <button class="btn btn-primary" type="submit">Send message</button>
+      </form>
+      <div class="stack">
+        <div class="card info-card">
+          <h2>School contact information</h2>
+          <p class="muted">Placeholders. Official details were not supplied.</p>
+          <ul class="info-list">
+            <li><span data-ico="mail"></span><span data-content="contact.email">info@your-school-domain.example (placeholder)</span></li>
+            <li><span data-ico="phone"></span><span data-content="contact.phone">+251 000 000 000 (placeholder)</span></li>
+            <li><span data-ico="pin"></span><span data-content="contact.address">School address, city, Ethiopia (to be added)</span></li>
+            <li><span data-ico="clock"></span><span data-content="contact.hours">Office hours (to be added)</span></li>
+          </ul>
+          <div class="social"><button class="icon-btn" data-act="social" data-net="facebook" aria-label="Facebook"><span data-ico="facebook"></span></button><button class="icon-btn" data-act="social" data-net="telegram" aria-label="Telegram"><span data-ico="send"></span></button><button class="icon-btn" data-act="social" data-net="youtube" aria-label="YouTube"><span data-ico="play"></span></button><button class="icon-btn" data-act="social" data-net="instagram" aria-label="Instagram"><span data-ico="camera"></span></button></div>
+        </div>
+        <form class="card form" data-form="feedback" novalidate>
+          <h2>Feedback</h2>
+          <label for="fRate">How would you rate this website?</label>
+          <select id="fRate" name="rate"><option value="5">5 · Excellent</option><option value="4">4 · Good</option><option value="3">3 · Fair</option><option value="2">2 · Poor</option><option value="1">1 · Very poor</option></select>
+          <label for="fText">Your feedback</label><textarea id="fText" name="text" rows="3" required></textarea>
+          <p class="err" role="alert" hidden></p>
+          <button class="btn btn-ghost" type="submit">Send feedback</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="grid g2 h-gap">
+      <section>
+        <h2>Frequently asked questions</h2>
+        <details class="faq"><summary>How do I enroll in a course?</summary><p>Create a free account, open Courses, choose a course and press Enroll.</p></details>
+        <details class="faq"><summary>How do I buy from the store?</summary><p>Add products to the cart, press Checkout and choose a payment method. In demo mode no money is taken and orders are marked “Awaiting payment”.</p></details>
+        <details class="faq"><summary>Which payment methods will be supported?</summary><p>Telebirr, CBE Birr and bank transfer. They need a verified payment gateway on a secure server before they can go live.</p></details>
+        <details class="faq"><summary>Where do I download digital purchases?</summary><p>My Account → Purchases lists every digital product you ordered.</p></details>
+        <details class="faq"><summary>Is my data safe?</summary><p>In demo mode data stays in your browser. Passwords and payment details are never stored.</p></details>
+      </section>
+      <section class="card support">
+        <h2>Customer support</h2>
+        <p>Order problems, download problems or account help: send a message with your order reference (it starts with SA-).</p>
+        <button class="btn btn-primary" data-act="focusContact">Contact support</button>
+        <button class="btn btn-ghost" data-act="goAccount" data-tab="orders">Check my orders</button>
+      </section>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEGAL ============ -->
+<section class="page" id="page-privacy" data-route="privacy" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">Legal</p><h1>Privacy Policy</h1></div></header>
+  <div class="container section prose">
+    <p class="badge demo">Template. Have it reviewed before going live.</p>
+    <h2>What we collect</h2><p>Name, email, phone and delivery address when you register, contact us or place an order. Learning activity such as progress and results.</p>
+    <h2>How we use it</h2><p>To run courses, process orders, answer messages and improve the platform. We do not sell personal data.</p>
+    <h2>Passwords and payments</h2><p>Passwords must be hashed on a secure server. Card, wallet and bank details must be handled only by the payment provider. This demo stores neither.</p>
+    <h2>Your rights</h2><p>You may ask to see, correct or delete your data. Use the contact page.</p>
+    <h2>Demo data</h2><p>In this demonstration everything is saved in your browser's localStorage and can be erased from Admin → Settings → Reset demo data.</p>
+  </div>
+</section>
+<section class="page" id="page-terms" data-route="terms" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">Legal</p><h1>Terms &amp; Conditions</h1></div></header>
+  <div class="container section prose">
+    <p class="badge demo">Template. Have it reviewed before going live.</p>
+    <h2>Use of the platform</h2><p>Accounts are personal. Do not share credentials or upload unlawful content.</p>
+    <h2>Store orders</h2><p>Prices are in ETB. An order is confirmed only after payment is verified. Digital products are delivered to your account after verification.</p>
+    <h2>Refunds</h2><p>Describe the school's refund policy here.</p>
+    <h2>Intellectual property</h2><p>Courses, products, images and projects belong to their creators. Downloading does not transfer ownership.</p>
+    <h2>Changes</h2><p>These terms may be updated. Continued use means acceptance.</p>
+  </div>
+</section>
+<section class="page" id="page-accessibility" data-route="accessibility" hidden>
+  <header class="page-hero"><div class="container"><p class="eyebrow gold">Accessibility</p><h1>Website Accessibility</h1></div></header>
+  <div class="container section prose">
+    <h2>What is built in</h2>
+    <ul class="check-list"><li>Keyboard navigation with visible focus and a skip link</li><li>Labels and ARIA names on controls, dialogs and live regions</li><li>Alternative text on every image</li><li>Dark and light themes with readable contrast</li><li>Reduced-motion support</li><li>Responsive layout from phones to desktops</li></ul>
+    <h2>Tell us about a barrier</h2><p>Use the contact page and we will fix it.</p>
+  </div>
+</section>
+
+<!-- ============ 404 ============ -->
+<section class="page" id="page-404" data-route="404" hidden>
+  <div class="container section notfound">
+    <img data-img="promo-404" alt="" loading="lazy">
+    <h1>404 · Page not found</h1>
+    <p>The page you opened does not exist or was moved.</p>
+    <div class="hero-cta"><a class="btn btn-primary" href="#home">Back to Home</a><a class="btn btn-ghost" href="#courses">Browse courses</a></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="container foot-grid">
+    <div>
+      <div class="brand foot-brand"><img class="logo" data-img="school-logo" alt="" width="46" height="46"><span class="brand-text"><b data-content="school.name">STRIVERS ACADEMY</b><small>Learning Management System</small></span></div>
+      <p class="foot-tag" data-i18n="tagline">Learn. Create. Innovate. Succeed.</p>
+      <div class="social"><button class="icon-btn" data-act="social" data-net="facebook" aria-label="Facebook"><span data-ico="facebook"></span></button><button class="icon-btn" data-act="social" data-net="telegram" aria-label="Telegram"><span data-ico="send"></span></button><button class="icon-btn" data-act="social" data-net="youtube" aria-label="YouTube"><span data-ico="play"></span></button><button class="icon-btn" data-act="social" data-net="instagram" aria-label="Instagram"><span data-ico="camera"></span></button></div>
+    </div>
+    <div><h4>Explore</h4><ul><li><a href="#about">About Us</a></li><li><a href="#courses">Courses</a></li><li><a href="#library">Digital Library</a></li><li><a href="#store">Online Store</a></li><li><a href="#projects">My Projects</a></li><li><a href="#gallery">Image Gallery</a></li></ul></div>
+    <div><h4>Support</h4><ul><li><a href="#contact">Contact Us</a></li><li><a href="#news">News</a></li><li><a href="#learning">Download Center</a></li><li><a href="#privacy">Privacy Policy</a></li><li><a href="#terms">Terms &amp; Conditions</a></li><li><a href="#accessibility">Accessibility</a></li></ul></div>
+    <div>
+      <h4>Newsletter</h4>
+      <form data-form="newsletter" novalidate class="news-form"><label class="sr-only" for="nlEmail">Email</label><input id="nlEmail" name="email" type="email" placeholder="you@example.com" required><button class="btn btn-gold btn-sm" type="submit">Subscribe</button></form>
+      <p class="err" role="alert" hidden></p>
+      <p class="foot-note">Demo build: data is saved in this browser only.</p>
+    </div>
+  </div>
+  <div class="foot-bottom container"><span>© <span id="yr"></span> <span data-content="school.name">STRIVERS ACADEMY</span>. All rights reserved.</span><span><a href="#director" data-guard="director">Director</a> · <a href="#admin" data-guard="admin">Admin</a></span></div>
+</footer>
+
+<button class="to-top" id="toTop" data-act="toTop" aria-label="Back to top" hidden><span data-ico="up"></span></button>
+
+<!-- ============ OVERLAYS ============ -->
+<div class="drawer-back" id="drawerBack" data-act="closeDrawers" hidden></div>
+<aside class="drawer" id="cartDrawer" hidden aria-label="Shopping cart" role="dialog" aria-modal="true">
+  <div class="drawer-head"><h2>Your cart</h2><button class="icon-btn" data-act="closeDrawers" aria-label="Close cart"><span data-ico="x"></span></button></div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+
+<div class="overlay" id="searchOverlay" hidden role="dialog" aria-modal="true" aria-label="Global search">
+  <div class="search-box">
+    <div class="field-inline big"><span data-ico="search"></span><input id="globalSearch" type="search" placeholder="Search courses, products, library, projects, news, images" autocomplete="off" aria-label="Global search"><button class="icon-btn" data-act="closeSearch" aria-label="Close search"><span data-ico="x"></span></button></div>
+    <div id="searchResults" aria-live="polite"></div>
+  </div>
+</div>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card" id="modalCard">
+    <button class="modal-x" data-act="closeModal" aria-label="Close dialog"><span data-ico="x"></span></button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Full image view">
+  <button class="modal-x light" data-act="closeLightbox" aria-label="Close full image"><span data-ico="x"></span></button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+</div>
+
+<div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
