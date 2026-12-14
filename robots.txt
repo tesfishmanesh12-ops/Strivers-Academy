@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tesfishmanesh12-ops.github.io/Strivers-Academy/sitemap.xml
