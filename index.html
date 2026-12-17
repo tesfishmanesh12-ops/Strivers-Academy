@@ -524,5 +524,19 @@
 <div class="toasts" id="toasts" aria-live="polite" aria-atomic="false"></div>
 
 <script src="script.js"></script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(function (registration) {
+        console.log("Strivers Academy PWA ready:", registration.scope);
+      })
+      .catch(function (error) {
+        console.error("PWA registration failed:", error);
+      });
+  });
+}
+</script>
 </body>
 </html>
